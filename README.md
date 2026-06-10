@@ -108,4 +108,4 @@ This project was developed by:
 - <b>Neha Susan Biju</b>
 - <b>Neha Fathima S</b>
 - <b>Vani A. K</b>
-- <b>Gayatri S</b>
+- <b>Gayathri.S</b>
